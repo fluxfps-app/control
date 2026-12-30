@@ -1,5 +1,5 @@
 {
-    "mantenimiento":  true,
+    "mantenimiento":  false,
     "mensaje":  "",
     "minima":  "1.0.2"
 }
